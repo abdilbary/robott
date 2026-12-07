@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    background: #0a0e17;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    margin: 10px 0 8px;
+    font-size: 20px;
+}
+
+/* مساحة الرسم: بتصغر عشان الروبوت والأزرار يظهروا في الشاشة من غير سكرول */
+canvas {
+    width: min(95%, 130vh);
+    height: auto;
+    border: 2px solid #1fc8c8;
+    border-radius: 12px;
+}
+
+/* مكان الأزرار */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 0 12px;
+}
+
+/* شكل الأزرار: الألوان والحواف */
+button {
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    background: #17a2a2;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1fc8c8;
+}
+
+button:active {
+    transform: scale(0.95);
+}

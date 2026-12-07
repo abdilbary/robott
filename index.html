@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Robot Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>3D Robot Simulation</h2>
+
+    <!-- مساحة الرسم -->
+    <canvas id="canvas" width="1200" height="600"></canvas>
+
+    <!-- الأزرار -->
+    <div class="controls">
+
+        <!-- تحريك الروبوت كله -->
+        <button onclick="moveLeft()">Move Left</button>
+        <button onclick="moveRight()">Move Right</button>
+        <button onclick="moveForward()">Forward</button>
+        <button onclick="moveBackward()">Backward</button>
+
+        <!-- المشي والتلويح -->
+        <button onclick="toggleWalk()">Walk / Stop</button>
+        <button onclick="wave()">Wave</button>
+
+        <!-- الرأس -->
+        <button onclick="headLeft()">Head Left</button>
+        <button onclick="headRight()">Head Right</button>
+
+        <!-- الذراعان -->
+        <button onclick="leftArmUp()">Left Arm Up</button>
+        <button onclick="leftArmDown()">Left Arm Down</button>
+        <button onclick="rightArmUp()">Right Arm Up</button>
+        <button onclick="rightArmDown()">Right Arm Down</button>
+
+        <!-- الكوعان -->
+        <button onclick="leftElbowPlus()">Left Elbow +</button>
+        <button onclick="leftElbowMinus()">Left Elbow -</button>
+        <button onclick="rightElbowPlus()">Right Elbow +</button>
+        <button onclick="rightElbowMinus()">Right Elbow -</button>
+
+        <!-- الرجلان -->
+        <button onclick="leftLegPlus()">Left Leg +</button>
+        <button onclick="leftLegMinus()">Left Leg -</button>
+        <button onclick="rightLegPlus()">Right Leg +</button>
+        <button onclick="rightLegMinus()">Right Leg -</button>
+
+        <!-- الحجم (Scaling) -->
+        <button onclick="scaleUp()">Scale +</button>
+        <button onclick="scaleDown()">Scale -</button>
+
+        <!-- إرجاع الروبوت لوضعه الأساسي -->
+        <button onclick="resetRobot()">Reset</button>
+
+    </div>
+
+    <!-- لازم يكون آخر الصفحة عشان الـ canvas يكون اتحمّل -->
+    <script src="script.js"></script>
+</body>
+</html>
